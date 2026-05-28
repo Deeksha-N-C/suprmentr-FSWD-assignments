@@ -1,0 +1,33 @@
+/*p{
+    padding:20px;
+    margin:40px;
+    border:2px solid color-mix(in hsl shorter hue, color percentage, color percentage);
+    background-color:blueviolet;
+    text-align:center;
+}
+*/ 
+
+/*for entire web page*/
+*{
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    color: blueviolet;
+    font-size: 50px;
+}
+
+
+
+
+/*p{
+    padding:20px; /*makes sentence breathe. spacing across text is padding*/
+/*}
+
+p{
+    margin-left:100px; /*creates distance between elements. spacing from layout to content margin*/
+/*}
+
+p{
+    border: 3px dotted black;
+}*/
