@@ -1,0 +1,49 @@
+/* 10th feb*/
+
+
+/*
+selectors:{
+colour:Red;
+}
+*/
+
+/*element selector-tags->elements*/
+h1{
+    color:brown;
+}
+
+/*class selector - reusable(.)*/
+.highlight{
+    background-color:darkkhaki;
+    color: black;
+}
+
+/*id selector - unique(#) */
+#main{
+    color:blueviolet;
+}
+
+/*group selector*/
+h1,p{
+    color:chocolate;
+    font-family:'Times New Roman', Times, serif;
+}
+
+/*colors*/
+.color{
+    color: firebrick;    /*we can give hexavalue and can allocate color like color:*2234de;  we can give rgb value color:rgb(255,0,0);*/
+}
+
+/*fonts*/
+body{
+    font-family: cursive;
+    font-size:10px;
+    font-weight: bolder;
+}
+
+/*text alignment*/
+h1{
+    text-align:center;
+}
+
+/*box modelling*/
